@@ -1,0 +1,18 @@
+{
+  "period_start": "2024-01-01",
+  "period_end": "2026-04-18",
+  "total_central_gas_offer_cost_bcop": 11445.11,
+  "total_system_startup_purchase_bcop": 853.85,
+  "mean_central_gas_offer_cost_bcop_low_reservoir": 20.643,
+  "mean_central_gas_offer_cost_bcop_high_reservoir": 12.924,
+  "mean_system_startup_purchase_mcop_low_reservoir": 539.88,
+  "mean_system_startup_purchase_mcop_high_reservoir": 1107.39,
+  "mean_central_gas_mmbtu_per_mwh_low_reservoir": 8.785,
+  "mean_central_gas_mmbtu_per_mwh_high_reservoir": 9.097,
+  "peak_central_gas_offer_cost_date": "2024-12-12",
+  "peak_central_gas_offer_cost_bcop": 42.041,
+  "peak_system_startup_purchase_date": "2026-02-11",
+  "peak_system_startup_purchase_mcop": 5913.319,
+  "corr_reservoir_vs_central_gas_offer_cost": -0.386,
+  "corr_central_gas_startups_vs_system_startup_purchase": 0.138
+}

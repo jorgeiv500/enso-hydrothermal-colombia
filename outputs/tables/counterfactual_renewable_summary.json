@@ -1,0 +1,10 @@
+{
+  "panel_start": "2024-01-01",
+  "panel_end": "2026-04-18",
+  "best_all_days_scenario": "solar_wind_plus_200pct",
+  "best_all_days_avoided_offer_cost_bcop": 8260.93,
+  "best_all_days_displaced_central_gas_gwh": 13778.88,
+  "best_low_reservoir_scenario": "solar_wind_plus_200pct",
+  "best_low_reservoir_avoided_offer_cost_bcop": 652.85,
+  "best_low_reservoir_displaced_central_gas_gwh": 1321.15
+}

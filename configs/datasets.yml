@@ -1,0 +1,243 @@
+verified_on: "2026-04-21"
+datasets:
+  xm_metric_catalog:
+    provider: "XM / API oficial"
+    access: "xm_api"
+    sample_url: "https://servapibi.xm.com.co/Lists"
+    endpoint: "Lists"
+    sample_body:
+      MetricId: "ListadoMetricas"
+    category: "catalog"
+    use: "Catalogo oficial de metricas, entidades, tipos de endpoint y ventanas maximas."
+
+  xm_resource_catalog:
+    provider: "XM / API oficial"
+    access: "xm_api"
+    sample_url: "https://servapibi.xm.com.co/Lists"
+    endpoint: "Lists"
+    sample_body:
+      MetricId: "ListadoRecursos"
+      Entity: "Sistema"
+      Filter: []
+    category: "catalog"
+    use: "Catalogo oficial de recursos con tecnologia y fuente energetica."
+
+  xm_embalse_catalog:
+    provider: "XM / API oficial"
+    access: "xm_api"
+    sample_url: "https://servapibi.xm.com.co/Lists"
+    endpoint: "Lists"
+    sample_body:
+      MetricId: "ListadoEmbalses"
+      Entity: "Sistema"
+      Filter: []
+    category: "catalog"
+    use: "Catalogo oficial de embalses e hidrorregiones."
+
+  xm_generation_system:
+    provider: "XM / API oficial"
+    access: "xm_api"
+    sample_url: "https://servapibi.xm.com.co/hourly"
+    endpoint: "hourly"
+    sample_body:
+      MetricId: "Gene"
+      StartDate: "2026-04-01"
+      EndDate: "2026-04-01"
+      Entity: "Sistema"
+      Filter: []
+    category: "core_operation"
+    use: "Generacion horaria del sistema."
+
+  xm_generation_resource:
+    provider: "XM / API oficial"
+    access: "xm_api"
+    sample_url: "https://servapibi.xm.com.co/hourly"
+    endpoint: "hourly"
+    sample_body:
+      MetricId: "Gene"
+      StartDate: "2026-04-01"
+      EndDate: "2026-04-01"
+      Entity: "Recurso"
+      Filter: []
+    category: "core_operation"
+    use: "Generacion horaria por recurso para agregar gas, termica, hidraulica, solar y eolica."
+
+  xm_demand_system:
+    provider: "XM / API oficial"
+    access: "xm_api"
+    sample_url: "https://servapibi.xm.com.co/hourly"
+    endpoint: "hourly"
+    sample_body:
+      MetricId: "DemaReal"
+      StartDate: "2026-04-01"
+      EndDate: "2026-04-01"
+      Entity: "Sistema"
+      Filter: []
+    category: "core_operation"
+    use: "Demanda real horaria del SIN."
+
+  xm_reservoir_pct:
+    provider: "XM / API oficial"
+    access: "xm_api"
+    sample_url: "https://servapibi.xm.com.co/daily"
+    endpoint: "daily"
+    sample_body:
+      MetricId: "PorcVoluUtilDiar"
+      StartDate: "2026-04-01"
+      EndDate: "2026-04-10"
+      Entity: "Sistema"
+      Filter: []
+    category: "core_hydrology"
+    use: "Volumen util diario porcentual del sistema."
+
+  xm_inflows_pct:
+    provider: "XM / API oficial"
+    access: "xm_api"
+    sample_url: "https://servapibi.xm.com.co/daily"
+    endpoint: "daily"
+    sample_body:
+      MetricId: "PorcApor"
+      StartDate: "2026-04-01"
+      EndDate: "2026-04-10"
+      Entity: "Sistema"
+      Filter: []
+    category: "core_hydrology"
+    use: "Aportes diarios como proporcion de la media historica."
+
+  xm_weighted_spot_price:
+    provider: "XM / API oficial"
+    access: "xm_api"
+    sample_url: "https://servapibi.xm.com.co/daily"
+    endpoint: "daily"
+    sample_body:
+      MetricId: "PPPrecBolsNaci"
+      StartDate: "2026-04-01"
+      EndDate: "2026-04-10"
+      Entity: "Sistema"
+      Filter: []
+    category: "market_stress"
+    use: "Precio bolsa ponderado diario."
+
+  xm_scarcity_price:
+    provider: "XM / API oficial"
+    access: "xm_api"
+    sample_url: "https://servapibi.xm.com.co/daily"
+    endpoint: "daily"
+    sample_body:
+      MetricId: "PrecEsca"
+      StartDate: "2026-04-01"
+      EndDate: "2026-04-10"
+      Entity: "Sistema"
+      Filter: []
+    category: "market_stress"
+    use: "Precio diario de escasez."
+
+  xm_scarcity_activation_price:
+    provider: "XM / API oficial"
+    access: "xm_api"
+    sample_url: "https://servapibi.xm.com.co/daily"
+    endpoint: "daily"
+    sample_body:
+      MetricId: "PrecEscaAct"
+      StartDate: "2026-04-01"
+      EndDate: "2026-04-10"
+      Entity: "Sistema"
+      Filter: []
+    category: "market_stress"
+    use: "Precio diario de escasez de activacion."
+
+  ideam_precipitacion:
+    provider: "IDEAM / datos.gov.co"
+    access: "socrata"
+    dataset_id: "s54a-sgyg"
+    sample_url: "https://www.datos.gov.co/resource/s54a-sgyg.csv?$limit=5"
+    category: "national_climate_validation"
+    use: "Station precipitation for NOAA validation."
+
+  ideam_temperatura_aire:
+    provider: "IDEAM / datos.gov.co"
+    access: "socrata"
+    dataset_id: "sbwg-7ju4"
+    sample_url: "https://www.datos.gov.co/resource/sbwg-7ju4.csv?$limit=5"
+    category: "national_climate_validation"
+    use: "Station temperature for NOAA validation."
+
+  ideam_catalogo_estaciones:
+    provider: "IDEAM / datos.gov.co"
+    access: "socrata"
+    dataset_id: "hp9r-jxuu"
+    sample_url: "https://www.datos.gov.co/resource/hp9r-jxuu.csv?$limit=5"
+    category: "national_climate_validation"
+    use: "Station metadata and coordinates."
+
+  dane_divipola_municipios:
+    provider: "DANE / datos.gov.co"
+    access: "socrata"
+    dataset_id: "gdxc-w37w"
+    sample_url: "https://www.datos.gov.co/resource/gdxc-w37w.csv?$limit=5"
+    category: "geography"
+    use: "Municipality code harmonization."
+
+  dane_divipola_geo:
+    provider: "DANE / datos.gov.co"
+    access: "socrata"
+    dataset_id: "vafm-j2df"
+    sample_url: "https://www.datos.gov.co/resource/vafm-j2df.csv?$limit=5"
+    category: "geography"
+    use: "Municipality geolocations."
+
+  noaa_oni:
+    provider: "NOAA CPC"
+    access: "web"
+    sample_url: "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/ensostuff/ONI_v5.php"
+    category: "enso_core"
+    use: "Oceanic Nino Index for ENSO phase classification."
+
+  noaa_nino34:
+    provider: "NOAA PSL"
+    access: "web"
+    sample_url: "https://psl.noaa.gov/data/timeseries/month/Nino34/"
+    category: "enso_core"
+    use: "Continuous Nino 3.4 anomaly series."
+
+  noaa_nmme:
+    provider: "NOAA CPC"
+    access: "web"
+    sample_url: "https://www.cpc.ncep.noaa.gov/products/NMME/"
+    category: "seasonal_forecast"
+    use: "Multi-model seasonal forecasts."
+
+  noaa_cfsv2:
+    provider: "NOAA CPC / NCEP"
+    access: "web"
+    sample_url: "https://www.cpc.ncep.noaa.gov/products/people/wwang/cfsv2fcst/"
+    category: "seasonal_forecast"
+    use: "Operational seasonal forecast system."
+
+  noaa_cpc_global_precip:
+    provider: "NOAA PSL"
+    access: "web"
+    sample_url: "https://psl.noaa.gov/data/gridded/data.cpc.globalprecip.html"
+    category: "historical_climate"
+    use: "Global gridded precipitation for historical backtesting."
+
+  nasa_power_hourly:
+    provider: "NASA POWER"
+    access: "api"
+    sample_url: "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M,WS10M,ALLSKY_SFC_SW_DWN&community=RE&longitude=-74.0817&latitude=4.6097&start=20250101&end=20250102&format=JSON"
+    category: "renewable_resource"
+    use: "Hourly weather and renewable-resource features."
+
+  global_solar_atlas:
+    provider: "Global Solar Atlas"
+    access: "web"
+    sample_url: "https://globalsolaratlas.info/map?r=COL"
+    category: "renewable_resource"
+    use: "Long-run solar potential and candidate siting."
+
+  global_wind_atlas:
+    provider: "Global Wind Atlas"
+    access: "web"
+    sample_url: "https://globalwindatlas.info/en/area/Colombia"
+    category: "renewable_resource"
+    use: "Long-run wind potential and candidate siting."

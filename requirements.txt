@@ -1,0 +1,6 @@
+PyYAML>=6.0
+requests>=2.32.0
+pandas>=2.2.3
+matplotlib>=3.9.2
+lxml>=5.3.0
+pydataxm>=0.3.17

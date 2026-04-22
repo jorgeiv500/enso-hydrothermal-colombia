@@ -1,0 +1,170 @@
+verified_on: "2026-04-21"
+journals:
+  electric_power_systems_research:
+    display_name: "Electric Power Systems Research"
+    publisher: "Elsevier"
+    publishing_model: "Hybrid"
+    journal_url: "https://www.sciencedirect.com/journal/electric-power-systems-research"
+    template_url: "https://www.elsevier.com/researcher/author/policies-and-guidelines/latex-instructions"
+    latex_template: "Elsevier elsarticle"
+    open_access_apc: "USD 2870"
+    subscription_route: "Yes; no publication fee under subscription."
+    first_decision_days: 9
+    decision_after_review_days: 46
+    submission_to_acceptance_days: 117
+    acceptance_to_online_days: 10
+    verdict: "First choice"
+    fit: "Best direct fit for hydrothermal dispatch, unit commitment, gas cycling, optimization, and reliability."
+    caution: "Less fashionable than Applied Energy, but materially better on speed-to-decision and scope alignment."
+
+  journal_of_modern_power_systems_and_clean_energy:
+    display_name: "Journal of Modern Power Systems and Clean Energy"
+    publisher: "IEEE / State Grid / MPCE platform"
+    publishing_model: "Diamond OA"
+    journal_url: "https://www.mpce.info/"
+    template_url: "https://www.mpce.info/mpce/site/menus/20240516163236001"
+    apc_url: "https://www.mpce.info/mpce/site/menu/20231220145642001"
+    speed_url: "https://doaj.org/toc/2196-5420"
+    latex_template: "Official MPCE LaTeX Template"
+    open_access_apc: "No APC"
+    subscription_route: "Not applicable; diamond open access."
+    avg_submission_to_publication_weeks: 13
+    speed_note: "13 weeks is a DOAJ estimate, not a journal-side median."
+    verdict: "Best no-APC backup"
+    fit: "Strong fit for optimization, low-inertia grids, renewable integration, and learning-aided power-systems papers."
+    caution: "Use when no-APC OA matters more than brand prestige."
+
+  smart_energy:
+    display_name: "Smart Energy"
+    publisher: "Elsevier"
+    publishing_model: "Full OA"
+    journal_url: "https://www.sciencedirect.com/journal/smart-energy"
+    template_url: "https://www.elsevier.com/researcher/author/policies-and-guidelines/latex-instructions"
+    latex_template: "Elsevier elsarticle"
+    open_access_apc: "USD 3370"
+    first_decision_days: 2
+    acceptance_to_online_days: 4
+    verdict: "Best OA fit if budget exists"
+    fit: "Very strong fit for smart energy systems, AI, market design, storage, and renewable integration."
+    caution: "Fully OA only."
+
+  sustainable_energy_grids_and_networks:
+    display_name: "Sustainable Energy, Grids and Networks"
+    publisher: "Elsevier"
+    publishing_model: "Hybrid"
+    journal_url: "https://www.sciencedirect.com/journal/sustainable-energy-grids-and-networks"
+    template_url: "https://www.elsevier.com/researcher/author/policies-and-guidelines/latex-instructions"
+    latex_template: "Elsevier elsarticle"
+    subscription_route: "Yes; no APC under subscription."
+    first_decision_days: 6
+    decision_after_review_days: 76
+    submission_to_acceptance_days: 186
+    acceptance_to_online_days: 4
+    verdict: "Technically strong but slower"
+    fit: "Very good for stochastic optimization, ML, smart grids, storage, and cyber-physical energy systems."
+    caution: "Slower acceptance path than EPSR."
+
+  applied_energy:
+    display_name: "Applied Energy"
+    publisher: "Elsevier"
+    publishing_model: "Hybrid"
+    journal_url: "https://www.sciencedirect.com/journal/applied-energy"
+    guide_url: "https://www.sciencedirect.com/journal/applied-energy/publish/guide-for-authors"
+    template_url: "https://www.elsevier.com/researcher/author/policies-and-guidelines/latex-instructions"
+    latex_template: "Elsevier elsarticle"
+    subscription_route: "Yes; no APC under subscription."
+    verdict: "Ambitious option"
+    fit: "Good if the paper becomes a transfer-ready forecast-to-decision framework for hydro-dependent systems."
+    caution: "Higher desk-reject risk; stronger generalization story required."
+
+  energy:
+    display_name: "Energy"
+    publisher: "Elsevier"
+    publishing_model: "Hybrid"
+    journal_url: "https://www.sciencedirect.com/journal/energy"
+    guide_url: "https://www.sciencedirect.com/journal/energy/publish/guide-for-authors"
+    template_url: "https://www.elsevier.com/researcher/author/policies-and-guidelines/latex-instructions"
+    latex_template: "Elsevier elsarticle"
+    open_access_apc: "USD 4050"
+    subscription_route: "Yes; no APC under subscription."
+    first_decision_days: 8
+    decision_after_review_days: 57
+    submission_to_acceptance_days: 126
+    acceptance_to_online_days: 2
+    verdict: "Possible, but not first route"
+    fit: "Viable only if framed as national energy-system planning and transition."
+    caution: "Official scope explicitly says pure electric-energy papers are better suited to Smart Energy."
+
+  energy_and_ai:
+    display_name: "Energy and AI"
+    publisher: "Elsevier"
+    publishing_model: "Full OA"
+    journal_url: "https://www.sciencedirect.com/journal/energy-and-ai"
+    template_url: "https://www.elsevier.com/researcher/author/policies-and-guidelines/latex-instructions"
+    latex_template: "Elsevier elsarticle"
+    open_access_apc: "USD 4270"
+    first_decision_days: 6
+    decision_after_review_days: 57
+    submission_to_acceptance_days: 116
+    acceptance_to_online_days: 5
+    verdict: "AI-first option"
+    fit: "Good only if the AI contribution is central, not just an accessory to optimization."
+    caution: "Punishes papers where deep learning does not clearly add value over baselines."
+
+  energy_systems:
+    display_name: "Energy Systems"
+    publisher: "Springer Nature"
+    publishing_model: "Hybrid"
+    journal_url: "https://link.springer.com/journal/12667"
+    scope_url: "https://link.springer.com/journal/12667/aims-and-scope"
+    apc_url: "https://link.springer.com/journal/12667/how-to-publish-with-us"
+    template_url: "https://support.springernature.com/en/support/solutions/articles/6000127538-submit-a-latex-manuscript-to-a-springer-journal-using-overleaf"
+    latex_template: "Springer Nature LaTeX template"
+    open_access_apc: "GBP 2590 / USD 3490 / EUR 2890"
+    subscription_route: "Yes; no APC under subscription."
+    verdict: "Solid non-Elsevier alternative"
+    fit: "Good for stochastic optimization, unit commitment, electricity markets, and energy-system modeling."
+    caution: "Less obvious as a fast outlet because speed is not surfaced on the journal homepage."
+
+  ieee_open_access_journal_of_power_and_energy:
+    display_name: "IEEE Open Access Journal of Power and Energy"
+    publisher: "IEEE"
+    publishing_model: "Full OA"
+    journal_url: "https://open.ieee.org/publishing-options/topical-journals/"
+    template_url: "https://ieee-pes.org/publications/authors-kit/templates-and-sample-of-pes-technical-papers/"
+    author_tools_url: "https://journals.ieeeauthorcenter.ieee.org/create-your-ieee-journal-article/authoring-tools-and-templates/"
+    latex_template: "IEEE article templates + PES OAJPE LaTeX template"
+    open_access_apc: "Most fully OA IEEE journals are USD 2160 in 2026; confirm journal-specific details before submission."
+    target_publication_period_weeks: 10
+    verdict: "Fast IEEE-branded OA backup"
+    fit: "Good for strict power-systems framing with strong dispatch, reliability, and network language."
+    caution: "Full OA only; verify article charges at submission."
+
+  iet_renewable_power_generation:
+    display_name: "IET Renewable Power Generation"
+    publisher: "Wiley / IET"
+    publishing_model: "Full OA"
+    journal_url: "https://www.wiley.com/en-gb/publish/journal-finder/iet-renewable-power-generation/17521424"
+    template_url: "https://authors.wiley.com/author-resources/Journal-Authors/Prepare/new-journal-design.html"
+    latex_template: "Wiley NJD LaTeX template"
+    open_access_apc: "USD 3500"
+    first_decision_days: 67
+    acceptance_rate_pct: 46
+    verdict: "Renewables-focused fallback"
+    fit: "Reasonable if the paper shifts toward renewable mitigation and less toward system-wide gas cycling."
+    caution: "Speed is weaker than EPSR and Smart Energy."
+
+  energies:
+    display_name: "Energies"
+    publisher: "MDPI"
+    publishing_model: "Full OA"
+    journal_url: "https://www.mdpi.com/journal/energies"
+    stats_url: "https://www.mdpi.com/journal/energies/stats"
+    instructions_url: "https://www.mdpi.com/journal/energies/instructions"
+    template_url: "https://www.mdpi.com/authors/latex"
+    latex_template: "Official MDPI LaTeX template"
+    open_access_apc: "CHF 2600"
+    first_decision_days: 17
+    verdict: "Fast pragmatic backup"
+    fit: "Works if speed matters more than journal prestige and the paper is formatted as a broad energy-systems article."
+    caution: "Useful as a fallback, not the first prestige route."

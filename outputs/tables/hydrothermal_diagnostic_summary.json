@@ -1,0 +1,15 @@
+{
+  "start_date": "2024-01-01",
+  "end_date": "2026-04-21",
+  "n_days": 839,
+  "latest_reservoir_pct": 62.66,
+  "min_reservoir_pct": 28.56,
+  "latest_inflows_pct_hist": 129.64,
+  "peak_gas_share_pct": 30.25,
+  "peak_thermal_share_pct": 55.56,
+  "mean_weighted_price_cop_kwh": 431.46,
+  "days_price_above_scarcity": 103,
+  "days_hydro_stress_flag": 508,
+  "corr_reservoir_vs_gas_share": -0.553,
+  "corr_inflows_vs_gas_share": -0.556
+}

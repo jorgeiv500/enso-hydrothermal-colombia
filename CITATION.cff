@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: "ENSO Hydrothermal Stress Colombia"
+message: "If you use this repository, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Jorge Iván"
+    given-names: "Jorge"
+repository-code: "https://github.com/jorgeiv500/enso-hydrothermal-colombia"
+license: "MIT"
+version: "0.1.0"
+date-released: "2026-04-21"
+abstract: >
+  Reproducible open-data pipeline for diagnosing ENSO-linked hydrothermal stress,
+  gas dependence, and renewable-mitigation counterfactuals in Colombia using XM
+  and NOAA-derived datasets.

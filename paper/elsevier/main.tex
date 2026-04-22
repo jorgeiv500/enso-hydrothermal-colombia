@@ -1,0 +1,121 @@
+\documentclass[preprint,12pt]{elsarticle}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+\journal{Electric Power Systems Research}
+
+\begin{document}
+
+\begin{frontmatter}
+
+\title{Can solar and wind reduce gas-backup cycling costs during El Ni\~no?\\An open-data stochastic hydrothermal dispatch study for Colombia}
+
+\author[inst1]{Author One}
+\ead{author.one@example.com}
+
+\author[inst2]{Author Two}
+\ead{author.two@example.com}
+
+\address[inst1]{Affiliation 1}
+\address[inst2]{Affiliation 2}
+
+\begin{abstract}
+This manuscript stub is aligned with a power-systems journal route for a reproducible study of ENSO-driven hydrothermal stress in Colombia. The intended contribution is not a generic El Ni\~no commentary and not a pure forecasting paper. The study is framed as an open-data, forecast-to-decision workflow that quantifies whether gas-fired backup becomes materially expensive under hydroclimatic stress once startup, shutdown, ramping, part-load operation, and scarcity conditions are modeled explicitly, and whether solar, wind, storage, and demand flexibility reduce those costs without increasing reliability risk.
+\end{abstract}
+
+\begin{keyword}
+ENSO \sep El Ni\~no \sep hydrothermal dispatch \sep unit commitment \sep gas cycling \sep solar \sep wind \sep Colombia
+\end{keyword}
+
+\end{frontmatter}
+
+\section{Introduction}
+
+This file is intentionally a submission-ready skeleton rather than a filled manuscript. The project should develop into a paper that answers a narrow, testable question:
+
+\begin{quote}
+How much does gas-fired flexibility really cost in Colombia during ENSO-driven hydro stress, and how much of that burden can be mitigated by solar, wind, storage, and demand flexibility?
+\end{quote}
+
+The framing should remain in electric-power-systems language:
+
+\begin{itemize}
+  \item hydrothermal reliability stress;
+  \item startup and shutdown costs;
+  \item reservoir pressure and inflow deficits;
+  \item stochastic dispatch or unit commitment;
+  \item renewable mitigation and reliability trade-offs.
+\end{itemize}
+
+\section{Data}
+
+The code scaffold in this repository is built around public data only. The first manuscript version should draw from:
+
+\begin{itemize}
+  \item XM/SIMEM operational data for generation, demand, inflows, reservoir storage, startup/shutdown offer prices, plant parameters, and scarcity-price signals;
+  \item IDEAM station data for local climate validation;
+  \item NOAA ENSO and seasonal forecast products;
+  \item NASA POWER and global renewable atlases for renewable-resource scenarios.
+\end{itemize}
+
+\section{Methods}
+
+The recommended analysis stack is:
+
+\begin{enumerate}
+  \item historical diagnostic of hydro stress and gas response;
+  \item ENSO-aware scenario generation;
+  \item stochastic hydrothermal dispatch or unit commitment;
+  \item counterfactual renewable and storage mitigation scenarios;
+  \item reliability, cost, gas-cycling, and emissions evaluation.
+\end{enumerate}
+
+\section{Results}
+
+Populate this section only from code outputs. Suggested result blocks:
+
+\begin{itemize}
+  \item observed increase in thermal dependence under low inflows or low reservoir levels;
+  \item startup/shutdown and cycling-cost behavior of gas units;
+  \item forecast skill of climate-conditioned scenarios;
+  \item scenario comparison: gas-only vs.\ renewable-storage portfolios;
+  \item system cost, scarcity hours, reservoir outcomes, and avoided gas starts.
+\end{itemize}
+
+\section{Discussion}
+
+The discussion should avoid vague statements such as ``Colombia is not prepared.'' A publishable interpretation is:
+
+\begin{quote}
+Colombia's hydro-dominated system can preserve reliability during ENSO stress, but the economic and operational burden of gas-backed flexibility is larger than a fuel-only view suggests; renewable and storage portfolios should be valued partly for avoided thermal cycling and preserved reservoir resilience.
+\end{quote}
+
+\section{Data Availability}
+
+All code, manifests, and derived outputs should be archived in a versioned public repository. Large raw files should be downloaded from their original public sources and regenerated locally from scripts.
+
+\section{Declaration of Generative AI}
+
+During manuscript preparation, AI-assisted tools may be used for code organization, scaffolding, and language refinement. All scientific claims, source choices, analyses, and final text must be reviewed and approved by the human authors.
+
+\section*{References}
+
+\begin{thebibliography}{00}
+\bibitem{xm}
+XM. Public market and operational datasets for the Colombian power system. Accessed 2026-04-21.
+
+\bibitem{noaa}
+NOAA CPC and NOAA PSL. ENSO monitoring and seasonal forecast resources. Accessed 2026-04-21.
+
+\bibitem{ideam}
+IDEAM. Open meteorological station datasets for Colombia. Accessed 2026-04-21.
+\end{thebibliography}
+
+\end{document}

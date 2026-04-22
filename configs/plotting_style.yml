@@ -1,0 +1,33 @@
+figure_dpi: 500
+font_family: Times New Roman
+font_size: 8.2
+title_size: 9.3
+label_size: 8.0
+tick_size: 7.2
+legend_size: 7.2
+
+single_column_mm: 90
+one_half_column_mm: 140
+double_column_mm: 190
+
+paper_bg: "#ffffff"
+panel_bg: "#ffffff"
+ink: "#24344d"
+muted_ink: "#5d6a7a"
+grid: "#d9dee6"
+border: "#8da0b5"
+accent_blue: "#b9cadb"
+accent_ocre: "#d6a558"
+accent_terracotta: "#cb7d63"
+accent_plum: "#7a628b"
+accent_lilac: "#d7cce2"
+accent_sand: "#eadcc7"
+accent_green: "#7da27c"
+
+scenario_palette:
+  baseline: "#24344d"
+  solar_plus_100pct: "#d6a558"
+  wind_plus_100pct: "#7a628b"
+  solar_wind_plus_100pct: "#cb7d63"
+  solar_plus_200pct: "#b9cadb"
+  solar_wind_plus_200pct: "#7da27c"

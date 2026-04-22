@@ -1,0 +1,21 @@
+{
+  "period_start": "2024-01-01",
+  "period_end": "2026-04-18",
+  "oni_source": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/ensostuff/ONI_v5.php",
+  "online_threshold_kwh": 1000.0,
+  "all_gas_total_startups": 6839,
+  "central_gas_total_startups": 1984,
+  "all_gas_total_shutdowns": 6839,
+  "central_gas_total_shutdowns": 1980,
+  "peak_central_gas_startups_date": "2024-06-18",
+  "peak_central_gas_startups_value": 9,
+  "peak_central_gas_share_date": "2024-03-29",
+  "peak_central_gas_share_pct": 29.15,
+  "mean_central_gas_startups_low_reservoir": 1.85,
+  "mean_central_gas_startups_high_reservoir": 2.42,
+  "mean_central_gas_share_low_reservoir": 18.19,
+  "mean_central_gas_share_high_reservoir": 9.22,
+  "mean_central_gas_startups_el_nino_event": 2.18,
+  "mean_central_gas_startups_neutral_event": 2.37,
+  "price_above_scarcity_days_el_nino_event": 24
+}
